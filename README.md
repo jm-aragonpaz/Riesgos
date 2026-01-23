@@ -16,7 +16,7 @@
 
 ## Requirements
 
-- Python 3.10+ (recommended)
+- Python 3.10+ (recommended), v3.11.12 used 
 
 ## Installation
 
