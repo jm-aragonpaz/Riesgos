@@ -1,26 +1,26 @@
-# Proyecto: Riesgo crediticio (Credit Risk)
+# Project: Credit Risk Analysis
 
-Análisis de **riesgo de crédito** y predicción de **default** a partir de información del prestatario y del préstamo. El flujo completo (EDA, preparación de datos, ingeniería de variables y entrenamiento/evaluación de modelos) está documentado en un notebook.
+**Credit risk** analysis and **default** prediction based on borrower and loan information. The complete workflow (EDA, data preparation, feature engineering, and model training/evaluation) is documented in a notebook.
 
-## Contenido del repositorio
+## Repository Contents
 
-- `credit_risk.ipynb`: notebook principal del proyecto (explicación + análisis + modelos).
-- `credit_risk_dataset.csv`: dataset en formato CSV.
-- `function_definitions.py`: funciones auxiliares usadas en el notebook (métricas y dummies).
-- `requirements.txt`: dependencias de Python.
+- `credit_risk.ipynb`: main project notebook (explanations + analysis + models).
+- `credit_risk_dataset.csv`: dataset in CSV format.
+- `function_definitions.py`: auxiliary functions used in the notebook (metrics and dummies).
+- `requirements.txt`: Python dependencies.
 
 ## Dataset
 
-- **Fuente**: Kaggle, *Credit Risk Dataset* (`https://www.kaggle.com/datasets/laotse/credit-risk-dataset`)
+- **Source**: Kaggle, *Credit Risk Dataset* (`https://www.kaggle.com/datasets/laotse/credit-risk-dataset`)
 - **Target**: `loan_status` (0/1)
 
-## Requisitos
+## Requirements
 
-- Python 3.10+ (recomendado)
+- Python 3.10+ (recommended)
 
-## Instalación
+## Installation
 
-Crear un entorno virtual e instalar dependencias:
+Create a virtual environment and install dependencies:
 
 ```bash
 python -m venv .venv
@@ -28,33 +28,33 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-## Ejecución
+## Execution
 
-Abrir y ejecutar el notebook:
+Open and run the notebook:
 
 ```bash
 jupyter notebook credit_risk.ipynb
 ```
 
-Alternativamente (si usás JupyterLab):
+Alternatively (if using JupyterLab):
 
 ```bash
 jupyter lab
 ```
 
-## Qué incluye el notebook
+## What the Notebook Includes
 
-- Descripción general del dataset
+- Dataset overview
 - Data wrangling
-- Análisis exploratorio (uni/bivariado/multivariado)
-- PCA
-- Feature engineering y preparación final
-- Modelos de clasificación (KNN, árboles, Random Forest, regresión logística, SVM)
-- Comparación de modelos y mejora con boosting
+- Exploratory data analysis (univariate/bivariate/multivariate)
+- Principal Component Analysis (PCA)
+- Feature engineering and final preparation
+- Classification models (KNN, Decision Trees, Random Forest, Logistic Regression, SVM)
+- Model comparison and improvement with boosting
 
-## Tests (opcional)
+## Tests (optional)
 
-Si agregás/tenés tests con `pytest`, podés correr:
+If you add/have tests with `pytest`, you can run:
 
 ```bash
 pytest -q
